@@ -1,0 +1,38 @@
+{
+  "id": "scene-02",
+  "sceneNumber": 2,
+  "title": "Double Shift",
+  "subtitle": "Episode 2 · Twin Gurney Ward",
+  "hint": "Two gurneys patrol the ward. Check Beat 2 and Beat 7 on the beat bar before calling Action!",
+  "walls": [
+    { "x": 1, "y": 1 },
+    { "x": 1, "y": 2 },
+    { "x": 3, "y": 3 },
+    { "x": 3, "y": 4 }
+  ],
+  "heroStart": { "x": 0, "y": 5 },
+  "cameraStart": { "x": 1, "y": 4 },
+  "medicine": { "x": 2, "y": 2 },
+  "sweetheart": { "x": 5, "y": 2 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 0, "y": 2 },
+        { "x": 0, "y": 3 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 4, "y": 2 },
+        { "x": 4, "y": 3 },
+        { "x": 4, "y": 2 },
+        { "x": 4, "y": 1 }
+      ]
+    }
+  ],
+  "keyShotBeats": [2, 5, 8]
+}

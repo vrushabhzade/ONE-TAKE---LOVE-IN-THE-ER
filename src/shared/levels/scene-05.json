@@ -1,0 +1,42 @@
+{
+  "id": "scene-05",
+  "sceneNumber": 5,
+  "title": "Gurney Waltz",
+  "subtitle": "Episode 5 · Slipstream Alley",
+  "hint": "You can step into a square a gurney just left—just never swap squares head-on!",
+  "walls": [
+    { "x": 1, "y": 1 },
+    { "x": 3, "y": 1 },
+    { "x": 4, "y": 1 },
+    { "x": 1, "y": 3 },
+    { "x": 2, "y": 3 },
+    { "x": 3, "y": 3 }
+  ],
+  "heroStart": { "x": 0, "y": 2 },
+  "cameraStart": { "x": 0, "y": 3 },
+  "medicine": { "x": 3, "y": 2 },
+  "sweetheart": { "x": 5, "y": 4 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 1, "y": 2 },
+        { "x": 2, "y": 2 },
+        { "x": 2, "y": 1 },
+        { "x": 2, "y": 2 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 5, "y": 2 },
+        { "x": 5, "y": 1 },
+        { "x": 5, "y": 2 },
+        { "x": 4, "y": 2 }
+      ]
+    }
+  ],
+  "keyShotBeats": [3, 5, 8]
+}

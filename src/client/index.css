@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  --studio-bg: #181412;
+  --studio-panel: #251e1a;
+  --paper-cream: #faf2e4;
+  --paper-warm: #f0e3cb;
+  --paper-edge: #d8c6a8;
+  --ink-dark: #1c1917;
+  --ink-muted: #574c43;
+  --teal-hero: #0f766e;
+  --rose-heart: #be123c;
+  --amber-cam: #d97706;
+  --spotlight-gold: #f59e0b;
+  --wall-slate: #3a2f2a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--studio-bg);
+  color: var(--paper-cream);
+  font-family:
+    'Trebuchet MS', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+/* Handmade clapperboard diagonal stripes */
+.clapper-stripes {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    #faf2e4 0px,
+    #faf2e4 10px,
+    #1c1917 10px,
+    #1c1917 20px,
+    #c2410c 20px,
+    #c2410c 24px,
+    #1c1917 24px,
+    #1c1917 34px
+  );
+}
+
+/* Cardboard wall cross-hatch */
+.cardboard-wall {
+  background-color: #3a2f2a;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(250, 242, 228, 0.08) 0px,
+    rgba(250, 242, 228, 0.08) 3px,
+    transparent 3px,
+    transparent 9px
+  );
+  box-shadow:
+    inset 0 2px 0 rgba(255, 251, 244, 0.2),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.45),
+    0 2px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* Paper cutout lift */
+.paper-cutout {
+  filter: drop-shadow(0 2px 2px rgba(28, 25, 23, 0.35));
+}
+
+/* Warm spotlight vignette on the stage */
+.stage-spotlight {
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 2px #c8b392;
+}
+
+/* Perforated film strip edge for Poster card */
+.film-perforations {
+  background-image: radial-gradient(
+    circle,
+    #181412 4.5px,
+    transparent 5px
+  );
+  background-size: 16px 22px;
+  background-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-animate {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

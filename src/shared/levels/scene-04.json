@@ -1,0 +1,40 @@
+{
+  "id": "scene-04",
+  "sceneNumber": 4,
+  "title": "Glass Partition",
+  "subtitle": "Episode 4 · Split Ward Tracking",
+  "hint": "Walls block the camera too—route your boom around the glass divider to catch every key shot.",
+  "walls": [
+    { "x": 1, "y": 2 },
+    { "x": 2, "y": 2 },
+    { "x": 3, "y": 2 },
+    { "x": 4, "y": 2 }
+  ],
+  "heroStart": { "x": 0, "y": 1 },
+  "cameraStart": { "x": 2, "y": 3 },
+  "medicine": { "x": 1, "y": 4 },
+  "sweetheart": { "x": 4, "y": 4 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 2, "y": 4 },
+        { "x": 3, "y": 4 },
+        { "x": 3, "y": 5 },
+        { "x": 2, "y": 5 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 0, "y": 3 },
+        { "x": 1, "y": 3 },
+        { "x": 2, "y": 3 },
+        { "x": 1, "y": 3 }
+      ]
+    }
+  ],
+  "keyShotBeats": [2, 5, 8]
+}

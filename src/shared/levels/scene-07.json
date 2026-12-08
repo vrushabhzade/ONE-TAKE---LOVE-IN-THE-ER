@@ -1,0 +1,50 @@
+{
+  "id": "scene-07",
+  "sceneNumber": 7,
+  "title": "Season Finale: One Take",
+  "subtitle": "Episode 7 · All Hands in Frame",
+  "hint": "Final reel! Time all three gurneys and keep your Hero framed across every key beat.",
+  "walls": [
+    { "x": 2, "y": 1 },
+    { "x": 2, "y": 2 },
+    { "x": 3, "y": 3 },
+    { "x": 1, "y": 4 }
+  ],
+  "heroStart": { "x": 0, "y": 0 },
+  "cameraStart": { "x": 1, "y": 1 },
+  "medicine": { "x": 3, "y": 1 },
+  "sweetheart": { "x": 4, "y": 4 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 1, "y": 0 },
+        { "x": 1, "y": 1 },
+        { "x": 1, "y": 2 },
+        { "x": 1, "y": 1 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 4, "y": 1 },
+        { "x": 4, "y": 2 },
+        { "x": 3, "y": 2 },
+        { "x": 4, "y": 2 }
+      ]
+    },
+    {
+      "id": "bed-3",
+      "label": "Gurney C",
+      "route": [
+        { "x": 3, "y": 4 },
+        { "x": 4, "y": 4 },
+        { "x": 5, "y": 4 },
+        { "x": 4, "y": 4 }
+      ]
+    }
+  ],
+  "keyShotBeats": [2, 4, 6, 8]
+}

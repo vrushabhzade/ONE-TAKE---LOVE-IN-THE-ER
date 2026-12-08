@@ -1,0 +1,41 @@
+{
+  "id": "scene-03",
+  "sceneNumber": 3,
+  "title": "The Waiting Room",
+  "subtitle": "Episode 3 · Don't Rush the Cue",
+  "hint": "Wait until Beat 8 to step onto your Sweetheart's mark—arriving early ruins the take!",
+  "walls": [
+    { "x": 1, "y": 0 },
+    { "x": 2, "y": 0 },
+    { "x": 2, "y": 2 },
+    { "x": 2, "y": 3 },
+    { "x": 4, "y": 3 }
+  ],
+  "heroStart": { "x": 0, "y": 2 },
+  "cameraStart": { "x": 1, "y": 4 },
+  "medicine": { "x": 2, "y": 1 },
+  "sweetheart": { "x": 3, "y": 2 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 4, "y": 1 },
+        { "x": 4, "y": 2 },
+        { "x": 3, "y": 2 },
+        { "x": 3, "y": 1 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 1, "y": 3 },
+        { "x": 0, "y": 3 },
+        { "x": 0, "y": 4 },
+        { "x": 1, "y": 4 }
+      ]
+    }
+  ],
+  "keyShotBeats": [3, 6, 8]
+}

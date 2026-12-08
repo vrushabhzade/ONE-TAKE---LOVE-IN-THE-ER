@@ -1,0 +1,50 @@
+{
+  "id": "scene-06",
+  "sceneNumber": 6,
+  "title": "Code Red Close-Up",
+  "subtitle": "Episode 6 · Four-Beat Coverage",
+  "hint": "Four key shots this episode! Sweep the camera smoothly across the central gurneys.",
+  "walls": [
+    { "x": 1, "y": 1 },
+    { "x": 4, "y": 1 },
+    { "x": 3, "y": 3 },
+    { "x": 3, "y": 4 }
+  ],
+  "heroStart": { "x": 0, "y": 1 },
+  "cameraStart": { "x": 2, "y": 2 },
+  "medicine": { "x": 3, "y": 1 },
+  "sweetheart": { "x": 2, "y": 3 },
+  "beds": [
+    {
+      "id": "bed-1",
+      "label": "Gurney A",
+      "route": [
+        { "x": 2, "y": 2 },
+        { "x": 2, "y": 1 },
+        { "x": 2, "y": 2 },
+        { "x": 1, "y": 2 }
+      ]
+    },
+    {
+      "id": "bed-2",
+      "label": "Gurney B",
+      "route": [
+        { "x": 3, "y": 2 },
+        { "x": 4, "y": 2 },
+        { "x": 5, "y": 2 },
+        { "x": 4, "y": 2 }
+      ]
+    },
+    {
+      "id": "bed-3",
+      "label": "Gurney C",
+      "route": [
+        { "x": 1, "y": 3 },
+        { "x": 2, "y": 3 },
+        { "x": 2, "y": 4 },
+        { "x": 1, "y": 4 }
+      ]
+    }
+  ],
+  "keyShotBeats": [2, 4, 6, 8]
+}
